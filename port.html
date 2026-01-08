@@ -1,0 +1,975 @@
+<!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('contact')">&times;</span>
+            <h2>Get In Touch</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 25px; color: #b8c5d6;">
+                Feel free to reach out! I'd love to hear from you.
+            </p>
+            
+            <form id="contactFormModal" style="display: flex; flex-direction: column; gap: 20px;">
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1rem; color: #00d4ff;">Your Name</label>
+                    <input type="text" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1rem; color: #00d4ff;">Your Email</label>
+                    <input type="email" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1rem; color: #00d4ff;">Subject</label>
+                    <input type="text" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1rem; color: #00d4ff;">Message</label>
+                    <textarea required rows="6"
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; resize: vertical;
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'"></textarea>
+                </div>
+                
+                <button type="submit" 
+                    style="padding: 15px 30px; background: linear-gradient(135deg, #00d4ff, #00ff88); 
+                    color: white; border: none; border-radius: 50px; font-size: 1.1rem; 
+                    font-weight: 600; cursor: pointer; transition: all 0.3s ease; 
+                    box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);"
+                    onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 10px 30px rgba(0, 212, 255, 0.6)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 20px rgba(0, 212, 255, 0.4)'">
+                    Send Message
+                </button>
+            </form>
+            
+            <div style="margin-top: 30px; padding-top: 30px; border-top: 2px solid rgba(0, 212, 255, 0.2);">
+                <p style="font-size: 1rem; line-height: 1.8; color: #b8c5d6;">
+                    <strong style="color: #00d4ff;">Or reach me directly:</strong><br>
+                    📧 steven.alto05@gmail.com<br>
+                    📱 +63 909 527 1959<br>
+                    📍 Brgy.Quios, Panitan, Capiz
+                </p>
+            </div>
+        </div>
+    </div><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhon Steven Altoveros - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: white;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .left-section {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            animation: fadeInLeft 0.8s ease;
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .profile-image-container {
+            position: relative;
+            width: 220px;
+            height: 220px;
+        }
+
+        .profile-image {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 5px solid #00d4ff;
+            object-fit: cover;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0, 212, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 50px rgba(0, 212, 255, 0.5);
+        }
+
+        .name-title h1 {
+            font-size: 3.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            line-height: 1.2;
+            background: linear-gradient(135deg, #00d4ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .bio {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #b8c5d6;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(0, 255, 136, 0.2));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: white;
+            font-size: 22px;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(0, 212, 255, 0.3);
+        }
+
+        .social-icon:hover {
+            background: linear-gradient(135deg, #00d4ff, #00ff88);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 212, 255, 0.4);
+        }
+
+        .right-section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            animation: fadeInRight 0.8s ease;
+        }
+
+        .menu-item {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 255, 136, 0.1));
+            padding: 22px 35px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: white;
+            border: 2px solid rgba(0, 212, 255, 0.2);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-item:hover {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.25), rgba(0, 255, 136, 0.25));
+            transform: translateX(15px);
+            box-shadow: 0 8px 25px rgba(0, 212, 255, 0.3);
+            border-color: rgba(0, 212, 255, 0.5);
+        }
+
+        .menu-item span {
+            font-size: 1.35rem;
+            font-weight: 500;
+        }
+
+        .menu-item .arrow {
+            font-size: 1.6rem;
+            transition: transform 0.3s ease;
+        }
+
+        .menu-item:hover .arrow {
+            transform: translateX(5px);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .modal.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, #1e2a38 0%, #16213e 100%);
+            padding: 45px;
+            border-radius: 25px;
+            max-width: 950px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            border: 2px solid rgba(0, 212, 255, 0.3);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 32px;
+            cursor: pointer;
+            color: white;
+            background: rgba(255, 255, 255, 0.1);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(0, 212, 255, 0.3);
+        }
+
+        .close-btn:hover {
+            background: rgba(255, 59, 59, 0.8);
+            transform: rotate(90deg);
+            border-color: #ff3b3b;
+        }
+
+        .modal-content h2 {
+            font-size: 2.8rem;
+            margin-bottom: 35px;
+            background: linear-gradient(135deg, #00d4ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .items-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .item-card {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 255, 136, 0.1));
+            padding: 18px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid rgba(0, 212, 255, 0.2);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .item-card:hover {
+            transform: translateY(-8px);
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(0, 255, 136, 0.2));
+            box-shadow: 0 15px 35px rgba(0, 212, 255, 0.4);
+            border-color: rgba(0, 212, 255, 0.5);
+        }
+
+        .item-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .item-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .item-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+            color: #00d4ff;
+        }
+
+        .item-card p {
+            font-size: 0.95rem;
+            color: #b8c5d6;
+        }
+
+        .resume-item {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 255, 136, 0.1));
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 18px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(0, 212, 255, 0.2);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .resume-item:hover {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(0, 255, 136, 0.2));
+            transform: translateX(10px);
+            box-shadow: 0 10px 25px rgba(0, 212, 255, 0.4);
+            border-color: rgba(0, 212, 255, 0.5);
+        }
+
+        .resume-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #00d4ff;
+        }
+
+        .resume-item a {
+            color: #00ff88;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .resume-item a:hover {
+            color: #00d4ff;
+            transform: translateX(5px);
+        }
+
+        /* Image Viewer Modal */
+        .image-viewer {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .image-viewer.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .image-viewer-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+            animation: zoomIn 0.4s ease;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .image-viewer-content img {
+            max-width: 100%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 10px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+        }
+
+        .back-btn {
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #00d4ff, #00ff88);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);
+            z-index: 3000;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.6);
+        }
+
+        .back-btn::before {
+            content: "← ";
+        }
+
+        @media (max-width: 968px) {
+            .container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .name-title h1 {
+                font-size: 2.8rem;
+            }
+
+            .left-section {
+                align-items: center;
+                text-align: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+
+            .items-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .back-btn {
+                top: 15px;
+                left: 15px;
+                padding: 10px 20px;
+                font-size: 1rem;
+            }
+        }
+
+        /* Scrollbar Styling */
+        .modal-content::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        .modal-content::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+        }
+
+        .modal-content::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, #00d4ff, #00ff88);
+            border-radius: 10px;
+        }
+
+        .modal-content::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(135deg, #00ff88, #00d4ff);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="profile-image-container">
+                <img id="profileImg" src="me.png" alt="Profile Picture" class="profile-image">
+            </div>
+
+            <div class="name-title">
+                <h1>Jhon Steven<br>Altoveros</h1>
+            </div>
+
+            <p class="bio">
+                I am a 3rd Year Bachelor of Science in Information Technology student. I enjoy learning new technologies and applying my skills to real world projects.
+            </p>
+
+            <div class="social-links">
+                <a href="https://github.com/stevenalto123/JhonStevenAltoveros.git" class="social-icon" target="_blank">💻</a>
+                <a href="https://www.linkedin.com/in/jhon-steven-altoveros-ba53373a3" class="social-icon" target="_blank">💼</a>
+                <a href="mailto:steven.alto05@gmail.com" class="social-icon">✉️</a>
+            </div>
+        </div>
+
+        <div class="right-section">
+            <div class="menu-item" onclick="openModal('resume')">
+                <span>Resume & Letter</span>
+                <span class="arrow">→</span>
+            </div>
+
+            <div class="menu-item" onclick="openModal('certificates')">
+                <span>Certificates</span>
+                <span class="arrow">→</span>
+            </div>
+
+            <div class="menu-item" onclick="openModal('academic')">
+                <span>Academic Work</span>
+                <span class="arrow">→</span>
+            </div>
+
+            <div class="menu-item" onclick="openModal('signature')">
+                <span>Email Signature</span>
+                <span class="arrow">→</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Get In Touch Section (Outside Container) -->
+    <div style="max-width: 1400px; margin: 0 auto; padding: 60px 20px;">
+        <h2 style="font-size: 3rem; text-align: center; margin-bottom: 20px; background: linear-gradient(135deg, #00d4ff, #00ff88); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+            Get In Touch
+        </h2>
+        <p style="font-size: 1.2rem; text-align: center; color: #b8c5d6; margin-bottom: 50px;">
+            Feel free to reach out! I'd love to hear from you.
+        </p>
+        
+        <div style="max-width: 800px; margin: 0 auto; background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 255, 136, 0.1)); padding: 40px; border-radius: 25px; border: 2px solid rgba(0, 212, 255, 0.3); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);">
+            <form id="contactForm" style="display: flex; flex-direction: column; gap: 25px;">
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1.1rem; color: #00d4ff; font-weight: 500;">Your Name</label>
+                    <input type="text" id="senderName" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1.1rem; color: #00d4ff; font-weight: 500;">Your Email</label>
+                    <input type="email" id="senderEmail" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1.1rem; color: #00d4ff; font-weight: 500;">Subject</label>
+                    <input type="text" id="subject" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1.1rem; color: #00d4ff; font-weight: 500;">Message</label>
+                    <textarea id="message" required rows="6"
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; resize: vertical;
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'"></textarea>
+                </div>
+                
+                <button type="submit" 
+                    style="padding: 18px 40px; background: linear-gradient(135deg, #00d4ff, #00ff88); 
+                    color: white; border: none; border-radius: 50px; font-size: 1.2rem; 
+                    font-weight: 600; cursor: pointer; transition: all 0.3s ease; 
+                    box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);"
+                    onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 10px 30px rgba(0, 212, 255, 0.6)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 20px rgba(0, 212, 255, 0.4)'">
+                    Send Message
+                </button>
+            </form>
+            
+            <div style="margin-top: 40px; padding-top: 40px; border-top: 2px solid rgba(0, 212, 255, 0.2); text-align: center;">
+                <p style="font-size: 1.05rem; line-height: 2; color: #b8c5d6;">
+                    <strong style="color: #00d4ff; font-size: 1.2rem;">Or reach me directly:</strong><br>
+                    📧 steven.alto05@gmail.com<br>
+                    📱 +63 909 527 1959<br>
+                    📍 Brgy.Quios, Panitan, Capiz
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Modal -->
+    <div id="resumeModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('resume')">&times;</span>
+            <h2>Resume & Letters</h2>
+            <div id="resumeItems"></div>
+        </div>
+    </div>
+
+    <!-- Certificates Modal -->
+    <div id="certificatesModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('certificates')">&times;</span>
+            <h2>Certificates</h2>
+            <div id="certificatesItems" class="items-grid"></div>
+        </div>
+    </div>
+
+    <!-- Academic Work Modal -->
+    <div id="academicModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('academic')">&times;</span>
+            <h2>Academic Work</h2>
+            <div id="academicItems" class="items-grid"></div>
+        </div>
+    </div>
+
+    <!-- Email Signature Modal -->
+    <div id="signatureModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('signature')">&times;</span>
+            <h2>Email Signature</h2>
+            <div id="signatureItems" class="items-grid"></div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('contact')">&times;</span>
+            <h2>Get In Touch</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 25px; color: #b8c5d6;">
+                Feel free to reach out! I'd love to hear from you.
+            </p>
+            
+            <form id="contactForm" style="display: flex; flex-direction: column; gap: 20px;">
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1rem; color: #00d4ff;">Your Name</label>
+                    <input type="text" id="senderName" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1rem; color: #00d4ff;">Your Email</label>
+                    <input type="email" id="senderEmail" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1rem; color: #00d4ff;">Subject</label>
+                    <input type="text" id="subject" required 
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <label style="font-size: 1rem; color: #00d4ff;">Message</label>
+                    <textarea id="message" required rows="6"
+                        style="padding: 15px; border-radius: 10px; border: 2px solid rgba(0, 212, 255, 0.3); 
+                        background: rgba(0, 212, 255, 0.05); color: white; font-size: 1rem; 
+                        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; resize: vertical;
+                        transition: all 0.3s ease;"
+                        onfocus="this.style.borderColor='rgba(0, 212, 255, 0.6)'"
+                        onblur="this.style.borderColor='rgba(0, 212, 255, 0.3)'"></textarea>
+                </div>
+                
+                <button type="submit" 
+                    style="padding: 15px 30px; background: linear-gradient(135deg, #00d4ff, #00ff88); 
+                    color: white; border: none; border-radius: 50px; font-size: 1.1rem; 
+                    font-weight: 600; cursor: pointer; transition: all 0.3s ease; 
+                    box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);"
+                    onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 10px 30px rgba(0, 212, 255, 0.6)'"
+                    onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 20px rgba(0, 212, 255, 0.4)'">
+                    Send Message
+                </button>
+            </form>
+            
+            <div style="margin-top: 30px; padding-top: 30px; border-top: 2px solid rgba(0, 212, 255, 0.2);">
+                <p style="font-size: 1rem; line-height: 1.8; color: #b8c5d6;">
+                    <strong style="color: #00d4ff;">Or reach me directly:</strong><br>
+                    📧 steven.alto05@gmail.com<br>
+                    📱 +63 909 527 1959<br>
+                    📍 Brgy.Quios, Panitan, Capiz
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Viewer Modal -->
+    <div id="imageViewer" class="image-viewer">
+        <button class="back-btn" onclick="closeImageViewer()">Back</button>
+        <div class="image-viewer-content">
+            <img id="viewerImg" src="" alt="Full View">
+        </div>
+    </div>
+
+    <script>
+        // ============================================
+        // ADD YOUR CONTENT HERE
+        // ============================================
+
+        // Resume & Letters
+        const resumeData = [
+            {
+                title: "Resume",
+                description: "  ",
+                link: "JHON STEVEN ALTOVEROSport.pdf"
+            },
+            {
+                title: "Cover Letter",
+                description: "  ",
+                link: "Jhon Steven Altoverosport2.pdf"
+            }
+        ];
+
+        // Certificates
+        const certificatesData = [
+            {
+                title: "Wadhwani Foundation Certificate",
+                image: "wadhwani.png",
+                description: "Completed 10hrs of training"
+            },
+            {
+                title: "Artificial Intelligence for Students",
+                image: "ai for students.png",
+                description: "Artificial Intelligence for Students certification"
+            },
+            {
+                title: "AI Tips for Business Analysts",
+                image: "ai tips.png",
+                description: "AI Tips for Business Analysts certification"
+            },
+            {
+                title: "Practice Exam 1 for GitHub Copilot",
+                image: "pract exam 1.jpg",
+                description: "Practice Exam 1 for GitHub Copilot certification"
+            }
+        ];
+
+        // Academic Work
+        const academicData = [
+            {
+                title: "Student Management System",
+                image: "midterm project.png",
+                description: "Midterm Project"
+            },
+            {
+                title: "Library System",
+                image: "midterm2.jpg",
+                description: "Midterm Project"
+            },
+            {
+                title: "DaFlavors: AN EXCLUSIVE VENUE AND EVENT CATERING MANAGEMENT SYSTEM",
+                image: "collab.png",
+                description: "Collaboration Project"
+            }
+        ];
+
+        // Email Signature
+        const signatureData = [
+            {
+                title: "Email Signature",
+                image: "signa.png",
+                description: "   "
+            }
+        ];
+
+        // ============================================
+        // FUNCTIONS
+        // ============================================
+
+        function openModal(type) {
+            document.getElementById(type + 'Modal').classList.add('active');
+        }
+
+        function closeModal(type) {
+            document.getElementById(type + 'Modal').classList.remove('active');
+        }
+
+        function openImageViewer(imageSrc) {
+            document.getElementById('viewerImg').src = imageSrc;
+            document.getElementById('imageViewer').classList.add('active');
+        }
+
+        function closeImageViewer() {
+            document.getElementById('imageViewer').classList.remove('active');
+        }
+
+        // Display Resume Items
+        function displayResumeItems() {
+            const container = document.getElementById('resumeItems');
+            container.innerHTML = '';
+            
+            resumeData.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'resume-item';
+                div.innerHTML = `
+                    <h3>${item.title}</h3>
+                    <p>${item.description}</p>
+                    <a href="${item.link}" target="_blank">Download/View →</a>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        // Display Certificate Items
+        function displayCertificates() {
+            const container = document.getElementById('certificatesItems');
+            container.innerHTML = '';
+            
+            certificatesData.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'item-card';
+                div.innerHTML = `
+                    <img src="${item.image}" alt="${item.title}">
+                    <h3>${item.title}</h3>
+                    <p>${item.description}</p>
+                `;
+                div.onclick = () => openImageViewer(item.image);
+                container.appendChild(div);
+            });
+        }
+
+        // Display Academic Items
+        function displayAcademic() {
+            const container = document.getElementById('academicItems');
+            container.innerHTML = '';
+            
+            academicData.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'item-card';
+                div.innerHTML = `
+                    <img src="${item.image}" alt="${item.title}">
+                    <h3>${item.title}</h3>
+                    <p>${item.description}</p>
+                `;
+                div.onclick = () => openImageViewer(item.image);
+                container.appendChild(div);
+            });
+        }
+
+        // Display Email Signature Items
+        function displaySignature() {
+            const container = document.getElementById('signatureItems');
+            container.innerHTML = '';
+            
+            signatureData.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'item-card';
+                div.innerHTML = `
+                    <img src="${item.image}" alt="${item.title}">
+                    <h3>${item.title}</h3>
+                    <p>${item.description}</p>
+                `;
+                div.onclick = () => openImageViewer(item.image);
+                container.appendChild(div);
+            });
+        }
+
+        // Initialize all displays
+        displayResumeItems();
+        displayCertificates();
+        displayAcademic();
+        displaySignature();
+
+        // Handle Contact Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('senderName').value;
+            const email = document.getElementById('senderEmail').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Create mailto link
+            const mailtoLink = `mailto:steven.alto05@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
+            
+            // Open email client
+            window.location.href = mailtoLink;
+            
+            // Show success message
+            alert('Opening your email client... Please send the message from there!');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target.classList.contains('modal')) {
+                e.target.classList.remove('active');
+            }
+            if (e.target.id === 'imageViewer') {
+                closeImageViewer();
+            }
+        });
+    </script>
+</body>
+</html>
